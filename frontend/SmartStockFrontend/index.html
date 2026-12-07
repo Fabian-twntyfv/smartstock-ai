@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartStock AI - Iniciar Sesión</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card shadow card-login p-4">
+      <h3 class="text-center text-primary fw-bold">SmartStock AI</h3>
+      <p class="text-center text-muted">Sistema Inteligente de Inventario</p>
+      <form id="formLogin">
+        <div class="mb-3">
+          <label class="form-label">Correo electrónico</label>
+          <input type="email" id="correo" class="form-control" value="admin@smartstock.com" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Contraseña</label>
+          <input type="password" id="clave" class="form-control" value="123456" required>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Ingresar</button>
+        <div id="mensajeError" class="text-danger mt-2 text-center"></div>
+      </form>
+    </div>
+  </div>
+  <script src="js/config.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Carpetas pesadas y temporales de Visual Studio / C#
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+
+# Archivos temporales de sistema
+Thumbs.db
+.DS_Store
+
+# Videos y archivos pesados
+*.mp4
+*.zip

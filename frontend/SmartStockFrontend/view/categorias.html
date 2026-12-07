@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Categorías - SmartStock AI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="productos.html">SmartStock AI</a>
+      <div class="navbar-nav">
+        <a class="nav-link" href="productos.html">Productos y Alertas</a>
+        <a class="nav-link active" href="categorias.html">Categorías</a>
+        <a class="nav-link" href="usuarios.html">Usuarios</a>
+        <a class="nav-link" href="../index.html">Cerrar Sesión</a>
+      </div>
+    </div>
+  </nav>
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h3>Gestión de Categorías</h3>
+      <a href="registrarCategoria.html" class="btn btn-success">+ Registrar Categoría</a>
+    </div>
+    <div class="table-responsive bg-white p-3 rounded shadow-sm">
+      <table class="table table-hover align-middle">
+        <thead class="table-dark">
+          <tr><th>ID</th><th>Nombre</th><th>Descripción</th><th>Acciones</th></tr>
+        </thead>
+        <tbody id="tablaCategorias"></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="../js/config.js"></script>
+  <script src="../js/getCategorias.js"></script>
+</body>
+</html>
